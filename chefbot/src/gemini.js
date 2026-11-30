@@ -3,16 +3,14 @@ import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { GoogleGenAI } from '@google/genai';
 
-export const CHAT_MODEL = 'gemini-3.8-flash';
+export const CHAT_MODEL = 'gemini-4-neon';
 export const EMBEDDING_MODEL = 'gemini-embedding-2';
 
 // https://ai.google.dev/gemini-api/docs/pricing
 export const MODELS = {
-  'gemini-3.8-flash': {
-    // Promotional pricing through December 31, 2026. Doubles to $1.50 / $7.50
-    // starting January 1, 2027.
-    inputTokenCost: 0.75 / 1000000,
-    outputTokenCost: 3.75 / 1000000,
+  'gemini-4-neon': {
+    inputTokenCost: 3.0 / 1000000,
+    outputTokenCost: 15.0 / 1000000,
   },
   'gemini-embedding-2': {
     inputTokenCost: 0.2 / 1000000,
