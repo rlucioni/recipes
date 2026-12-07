@@ -46,4 +46,4 @@ Serves 8
 2. Wipe down the pressure cooker. Return meat to pot and throw in everything else: ginger, garlic, scallions, doubanjiang, sherry, both soy sauces, onion, tomatoes, sugar, and the spices (star anise pods, cardamom pod, both types of peppercorns, cinnamon stick, and bay leaf). Putting the spices in a sachet avoids having to strain the soup later. Add enough water to barely cover.
 3. Cover and cook at high pressure for 30 minutes. Natural release.
 4. Depressurize. Reserve meat, skim fat, and strain soup (if you didn't use a sachet).
-5. Prepare toppings and noodles. Serve garnished with chili oil.
+5. Prepare toppings and noodles.
