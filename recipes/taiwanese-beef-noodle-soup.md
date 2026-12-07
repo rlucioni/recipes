@@ -3,7 +3,6 @@ course: main
 prep_time: long
 leftoverability: high_with_prep
 specialty_ingredients:
-  - meat
   - other
 ---
 # Taiwanese Beef Noodle Soup
@@ -14,11 +13,11 @@ Serves 8
 
 ### Soup
 
-- 4-5 pounds meat + bone material (e.g., 1 pound chicken backs, 1 pound oxtail, 3 pounds bone-in beef short rib)
+- 3 pounds beef short rib
+- 2 pounds beef chuck or shank
 - 6 large slices fresh ginger
 - 6 cloves garlic, crushed
 - 6 scallions, cut into thirds
-- 3 heaven-facing chilies, stems removed
 - 4 whole star anise pods
 - 1 red cardamom pod
 - 1 1/2 tablespoons Sichuan peppercorns
@@ -30,22 +29,21 @@ Serves 8
 - 1 onion, quartered
 - 2 tomatoes, cut into wedges
 - 2 tablespoons sugar
-- 1 cinammon stick
+- 1 cinnamon stick
 - 1 bay leaf
-- 1 tablespoon goji berries (optional)
-- enough water to barely cover
 
 ### Everything else
 
-- [noodles](alkaline-noodles.md)
+- [alkaline noodles](alkaline-noodles.md) or guanmiao noodles
 - [soft-boiled eggs](soft-boiled-eggs.md)
 - baby bok choy, blanched
 - chopped scallions and cilantro
+- [chili oil](chili-oil.md)
 
 ## Instructions
 
 1. Cut meat into large chunks. Add to a pressure cooker, cover with water, and bring to a boil. Boil vigorously for 1 minute before draining and rinsing the meat.
-2. Wipe down the pressure cooker. Return meat to pot and throw in everything else: ginger, garlic, scallions, chilies, star anise pods, cardamom pod, both types of peppercorns, doubanjiang, sherry, both soy sauces, onion, tomatoes, sugar, cinammon stick, bay leaf, and goji berries. Add enough water to barely cover.
+2. Wipe down the pressure cooker. Return meat to pot and throw in everything else: ginger, garlic, scallions, doubanjiang, sherry, both soy sauces, onion, tomatoes, sugar, and the spices (star anise pods, cardamom pod, both types of peppercorns, cinnamon stick, and bay leaf). Putting the spices in a sachet avoids having to strain the soup later. Add enough water to barely cover.
 3. Cover and cook at high pressure for 30 minutes. Natural release.
-4. Depressurize. Reserve meat, skim fat, strain soup.
+4. Depressurize. Reserve meat, skim fat, and strain soup (if you didn't use a sachet).
 5. Prepare toppings and noodles.
